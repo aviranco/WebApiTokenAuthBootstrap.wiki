@@ -1,1 +1,21 @@
 Welcome to the WebApiTokenAuthBootstrap wiki!
+
+WebApiTokenAuthBootstrap is a **Simple Token and Users Authentication and Authorization Bootstrap** for WebAPI applications. Provided with 'TokenAuthApiController' which has _built-in support_ for Login and Logout (cookies-based) and automatic token parsing and authenticating (inside query strings, form data or cookies).
+
+## Features
+**Token Based User Authentication**
+User Property inside the TokenAuthApiController (Id, Username, Role, LastAccess).
+
+**Token Based User Authorization**
+TokenAuthorizeAttribute with Access Level - Public, User, Admin or Anonymous.
+
+**Built-in Functionality**
+Login(), Logoff(), Error(), Unauthorized() Responses with various overloads.
+
+**Shared Dynamic Object Betwen Client and Server**
+UserData Property inside the TokenAuthApiController (Up to size of 4 KB storage).
+Great for caching data in the client side, especially for thin back-end applications like Single Page Applications.
+
+### Support or Contact
+Having trouble or any questions related to WebAPI Token Auth Bootstrap? Feel free to contact me at:
+admin@AviranCohen.com
