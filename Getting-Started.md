@@ -1,4 +1,4 @@
-## Getting Started
+### Install Package
 Install Package from Nuget console:
 ``` Install-Package WebApiTokenAuth ```
 
