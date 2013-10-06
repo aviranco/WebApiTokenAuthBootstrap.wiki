@@ -26,3 +26,11 @@ The WebAPI Token Auth Bootstrap allow you to configure it to your own needs, usi
                 {
                     {DefaultUnauthorizedMessageName, DefaultUnauthorizedMessage}
                 };
+
+**with the following default values:**
+
+    DefaultRolePropertyName = "role";
+    DefaultUnauthorizedMessageName = "You are no authorized to access this resource.";
+    DefaultUnauthorizedMessage = "You are no authorized to access this resource.";
+    DefaultTokenName = "token";
+    DefaultUserCookieName = "user";
