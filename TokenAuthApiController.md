@@ -28,7 +28,7 @@ Responses:
     }
 
 
-### Usage of the `TokenAuthenticationAttribute`, `Login()` and 'Error()' functionality:
+### Usage of the `TokenAuthenticationAttribute`, `Login()` and `Error()` functionality:
 
         // GET api/auth/login
         [ActionName("login")]
@@ -75,7 +75,7 @@ Responses:
             return Logout();
         }
 
-### Usage of the `TokenAuthenticationAttribute` and 'Ok()' functionality:
+### Usage of the `TokenAuthenticationAttribute` and `Ok()` functionality:
 
         // POST api/auth/register
         [ActionName("register")]
