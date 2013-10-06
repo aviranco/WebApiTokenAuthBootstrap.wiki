@@ -1,3 +1,20 @@
+The `TokenAuthApiController` inherits from `ApiController` and **provide the following properties**:
+UserMetadata User {get;}
+dynamic UserData {get;set;}
+PossibleDataModified {get;}
+
+As well as the following **functions (with various overloads)**:
+
+Business Layer related:
+Login();
+Logout();
+
+Responses:
+Ok();
+Error();
+Unauthorized();
+
+
 ### Usage of the `TokenAuthApiController`:
 
     /// <summary>
@@ -8,7 +25,7 @@
     }
 
 
-### Usage of the `TokenAuthenticationAttribute` with 'AccessLevel.Anonymous' and `Login()` functionality:
+### Usage of the `TokenAuthenticationAttribute`, `Login()` and 'Error()' functionality:
 
         // GET api/auth/login
         [ActionName("login")]
@@ -44,7 +61,7 @@
 
         }
 
-### Usage of the `TokenAuthenticationAttribute` with 'AccessLevel.User' and `Logout()` functionality:
+### Usage of the `TokenAuthenticationAttribute` and `Logout()` functionality:
 
         // POST api/auth/logout
         [ActionName("logout")]
@@ -55,7 +72,7 @@
             return Logout();
         }
 
-### Usage of the `TokenAuthenticationAttribute` with 'AccessLevel.Anonymous':
+### Usage of the `TokenAuthenticationAttribute` and 'Ok()' functionality:
 
         // POST api/auth/register
         [ActionName("register")]
