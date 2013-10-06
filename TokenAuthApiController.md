@@ -7,10 +7,12 @@ The `TokenAuthApiController` inherits from `ApiController` and **provide the fol
 As well as the following **functions (with various overloads)**:
 
 Business Layer related:
+
     Login();
     Logout();
 
 Responses:
+
     Ok();
     Error();
     Unauthorized();
