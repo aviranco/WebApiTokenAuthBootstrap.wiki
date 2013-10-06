@@ -1,18 +1,19 @@
 The `TokenAuthApiController` inherits from `ApiController` and **provide the following properties**:
-UserMetadata User {get;}
-dynamic UserData {get;set;}
-PossibleDataModified {get;}
+
+    UserMetadata User {get;}
+    dynamic UserData {get;set;}
+    PossibleDataModified {get;}
 
 As well as the following **functions (with various overloads)**:
 
 Business Layer related:
-Login();
-Logout();
+    Login();
+    Logout();
 
 Responses:
-Ok();
-Error();
-Unauthorized();
+    Ok();
+    Error();
+    Unauthorized();
 
 
 ### Usage of the `TokenAuthApiController`:
