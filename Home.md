@@ -14,6 +14,7 @@ User Property inside the `TokenAuthApiController` (Id, Username, Role, LastAcces
 
 **Shared Dynamic Object Betwen Client and Server**
 `UserData` Property inside the `TokenAuthApiController (Up to size of 4 KB storage).
+
 Great for caching data in the client side, especially for thin back-end applications like Single Page Applications.
 
 ### Support or Contact
