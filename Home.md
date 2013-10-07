@@ -24,9 +24,11 @@ admin@AviranCohen.com
 ### Change Log
 
 **1.0.2**
+
 Save the Last Access date for each token.
 `Ok()` function was added to the `TokenAuthApiController`.
 
 **1.0.1**
+
 Bug fix related to AccessLevel.Annonymous access being blocked.
 Comments were added.
