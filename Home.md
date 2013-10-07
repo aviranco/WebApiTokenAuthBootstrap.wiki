@@ -13,8 +13,8 @@ User Property inside the `TokenAuthApiController` (Id, Username, Role, LastAcces
 `Login()`, `Logoff()`, `Ok()`, `Error()`, `Unauthorized()` Responses with various overloads.
 
 **Shared Dynamic Object Betwen Client and Server**
-`UserData` Property inside the `TokenAuthApiController _(Up to size of 4 KB storage)_.
-_Great for caching data in the client side_, especially for thin back-end applications like Single Page Applications.
+`UserData` Property inside the `TokenAuthApiController (Up to size of 4 KB storage).
+Great for caching data in the client side, especially for thin back-end applications like Single Page Applications.
 
 ### Support or Contact
 Having trouble or any questions related to WebAPI Token Auth Bootstrap? Feel free to contact me at:
