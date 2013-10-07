@@ -19,3 +19,14 @@ Great for caching data in the client side, especially for thin back-end applicat
 ### Support or Contact
 Having trouble or any questions related to WebAPI Token Auth Bootstrap? Feel free to contact me at:
 admin@AviranCohen.com
+
+
+### Change Log
+
+**1.0.2**
+Save the Last Access date for each token.
+`Ok()` function was added to the `TokenAuthApiController`.
+
+**1.0.1**
+Bug fix related to AccessLevel.Annonymous access being blocked.
+Comments were added.
